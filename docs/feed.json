@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T11:50:05.973Z",
+ "generatedAt": "2026-11-30T12:05:53.042Z",
  "schemaVersion": 1,
  "cities": [
   "Houston",
@@ -62,12 +62,12 @@
   "od": "Organizational Development and Change"
  },
  "counts": {
-  "total": 60,
+  "total": 58,
   "curated": 11,
-  "crawled": 49,
+  "crawled": 47,
   "removed": 26,
   "undergraduate": 11,
-  "graduate": 49
+  "graduate": 47
  },
  "sources": [
   {
@@ -78,87 +78,87 @@
    "hr": 1,
    "inCorridor": 1,
    "error": null,
-   "seconds": 1.4
+   "seconds": 1.9
   },
   {
    "employer": "LSU",
    "adapter": "workday",
    "ok": true,
-   "fetched": 126,
+   "fetched": 125,
    "hr": 9,
    "inCorridor": 0,
    "error": null,
-   "seconds": 13.1
+   "seconds": 14
   },
   {
    "employer": "Ochsner Health",
    "adapter": "workday",
    "ok": true,
-   "fetched": 209,
+   "fetched": 210,
    "hr": 3,
    "inCorridor": 3,
    "error": null,
-   "seconds": 18.3
+   "seconds": 20.1
   },
   {
    "employer": "Shell",
    "adapter": "workday",
    "ok": true,
-   "fetched": 114,
+   "fetched": 102,
    "hr": 5,
-   "inCorridor": 1,
-   "error": null,
-   "seconds": 16.8
-  },
-  {
-   "employer": "Chevron",
-   "adapter": "workday",
-   "ok": true,
-   "fetched": 96,
-   "hr": 7,
-   "inCorridor": 0,
-   "error": null,
-   "seconds": 12.4
-  },
-  {
-   "employer": "Dow",
-   "adapter": "workday",
-   "ok": true,
-   "fetched": 167,
-   "hr": 15,
-   "inCorridor": 1,
-   "error": null,
-   "seconds": 15.3
-  },
-  {
-   "employer": "Baker Hughes",
-   "adapter": "workday",
-   "ok": true,
-   "fetched": 193,
-   "hr": 4,
    "inCorridor": 1,
    "error": null,
    "seconds": 17
   },
   {
+   "employer": "Chevron",
+   "adapter": "workday",
+   "ok": true,
+   "fetched": 76,
+   "hr": 6,
+   "inCorridor": 0,
+   "error": null,
+   "seconds": 12
+  },
+  {
+   "employer": "Dow",
+   "adapter": "workday",
+   "ok": true,
+   "fetched": 160,
+   "hr": 15,
+   "inCorridor": 1,
+   "error": null,
+   "seconds": 16.6
+  },
+  {
+   "employer": "Baker Hughes",
+   "adapter": "workday",
+   "ok": true,
+   "fetched": 191,
+   "hr": 4,
+   "inCorridor": 1,
+   "error": null,
+   "seconds": 18.2
+  },
+  {
    "employer": "Westlake",
    "adapter": "workday",
    "ok": true,
-   "fetched": 179,
+   "fetched": 177,
    "hr": 11,
    "inCorridor": 3,
    "error": null,
-   "seconds": 12.2
+   "seconds": 14
   },
   {
    "employer": "Marathon Petroleum",
    "adapter": "workday",
    "ok": true,
-   "fetched": 101,
+   "fetched": 94,
    "hr": 5,
    "inCorridor": 1,
    "error": null,
-   "seconds": 14.8
+   "seconds": 19.5
   },
   {
    "employer": "Occidental",
@@ -168,17 +168,17 @@
    "hr": 2,
    "inCorridor": 2,
    "error": null,
-   "seconds": 11.2
+   "seconds": 12.2
   },
   {
    "employer": "Sysco",
    "adapter": "workday",
    "ok": true,
-   "fetched": 198,
-   "hr": 27,
+   "fetched": 186,
+   "hr": 13,
    "inCorridor": 0,
    "error": null,
-   "seconds": 18.3
+   "seconds": 21
   },
   {
    "employer": "Hewlett Packard Enterprise",
@@ -188,7 +188,7 @@
    "hr": 23,
    "inCorridor": 8,
    "error": null,
-   "seconds": 27.6
+   "seconds": 34.7
   },
   {
    "employer": "Boyd Gaming",
@@ -204,21 +204,21 @@
    "employer": "Phillips 66",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 56,
+   "fetched": 46,
    "hr": 1,
    "inCorridor": 1,
    "error": null,
-   "seconds": 2.8
+   "seconds": 3.2
   },
   {
    "employer": "Cemex",
    "adapter": "successfactors",
-   "ok": false,
-   "fetched": 0,
-   "hr": 0,
-   "inCorridor": 0,
-   "error": "HTTP 403 from https://jobs.cemex.com/search/?q=human%20resources&startrow=0",
-   "seconds": 2.7
+   "ok": true,
+   "fetched": 332,
+   "hr": 32,
+   "inCorridor": 3,
+   "error": null,
+   "seconds": 34.3
   },
   {
    "employer": "Woodside Energy",
@@ -228,37 +228,37 @@
    "hr": 0,
    "inCorridor": 0,
    "error": null,
-   "seconds": 2
+   "seconds": 2.5
   },
   {
    "employer": "ExxonMobil",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 502,
+   "fetched": 504,
    "hr": 20,
    "inCorridor": 7,
    "error": null,
-   "seconds": 13.7
+   "seconds": 14.9
   },
   {
    "employer": "Arkema",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 76,
+   "fetched": 75,
    "hr": 7,
    "inCorridor": 0,
    "error": null,
-   "seconds": 10.3
+   "seconds": 14
   },
   {
    "employer": "Sasol",
    "adapter": "successfactors",
-   "ok": false,
-   "fetched": 0,
-   "hr": 0,
+   "ok": true,
+   "fetched": 45,
+   "hr": 1,
    "inCorridor": 0,
-   "error": "HTTP 403 from https://jobs.sasol.com/search/?q=human%20resources&startrow=0",
-   "seconds": 2.9
+   "error": null,
+   "seconds": 8.4
   },
   {
    "employer": "Entergy",
@@ -268,67 +268,67 @@
    "hr": 6,
    "inCorridor": 5,
    "error": null,
-   "seconds": 9.8
+   "seconds": 10.1
   },
   {
    "employer": "State of Louisiana",
    "adapter": "neogov",
-   "ok": true,
-   "fetched": 562,
-   "hr": 9,
-   "inCorridor": 7,
-   "error": null,
-   "seconds": 2
+   "ok": false,
+   "fetched": 0,
+   "hr": 0,
+   "inCorridor": 0,
+   "error": "fetch failed",
+   "seconds": 23
   },
   {
    "employer": "City of New Orleans",
    "adapter": "neogov",
-   "ok": true,
-   "fetched": 121,
-   "hr": 1,
-   "inCorridor": 1,
-   "error": null,
-   "seconds": 1.9
+   "ok": false,
+   "fetched": 0,
+   "hr": 0,
+   "inCorridor": 0,
+   "error": "fetch failed",
+   "seconds": 23
   },
   {
    "employer": "City of Houston",
    "adapter": "neogov",
-   "ok": true,
-   "fetched": 111,
+   "ok": false,
+   "fetched": 0,
    "hr": 0,
    "inCorridor": 0,
-   "error": null,
-   "seconds": 0.3
+   "error": "fetch failed",
+   "seconds": 23
   },
   {
    "employer": "Harris County",
    "adapter": "neogov",
-   "ok": true,
-   "fetched": 179,
-   "hr": 4,
-   "inCorridor": 4,
-   "error": null,
-   "seconds": 0.6
+   "ok": false,
+   "fetched": 0,
+   "hr": 0,
+   "inCorridor": 0,
+   "error": "fetch failed",
+   "seconds": 23
   },
   {
    "employer": "Jefferson Parish",
    "adapter": "neogov",
-   "ok": true,
-   "fetched": 56,
+   "ok": false,
+   "fetched": 0,
    "hr": 0,
    "inCorridor": 0,
-   "error": null,
-   "seconds": 0.2
+   "error": "fetch failed",
+   "seconds": 23
   },
   {
    "employer": "City of Kenner",
    "adapter": "neogov",
-   "ok": true,
-   "fetched": 19,
+   "ok": false,
+   "fetched": 0,
    "hr": 0,
    "inCorridor": 0,
-   "error": null,
-   "seconds": 0.1
+   "error": "fetch failed",
+   "seconds": 23
   },
   {
    "employer": "Woman's Hospital",
@@ -338,7 +338,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": null,
-   "seconds": 4.1
+   "seconds": 5.1
   },
   {
    "employer": "Arc of Greater New Orleans",
@@ -348,17 +348,17 @@
    "hr": 0,
    "inCorridor": 0,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   }
  ],
  "removed": [
   {
-   "id": "phillips-2027",
+   "id": "cajun-14622",
    "origin": "curated",
-   "employer": "Phillips 66",
-   "title": "2027 University Undergraduate Intern – Human Resources",
-   "url": "https://careers.phillips66.com/job/Houston-2027-University-Undergraduate-Intern-Human-Resources-TX-77042/1420108400/",
-   "reason": "page says \"this position has been filled\""
+   "employer": "Cajun Industries",
+   "title": "HR Operations Coordinator",
+   "url": "https://talent-cajunusa.icims.com/jobs/14622/hr-operations-coordinator/job",
+   "reason": "HTTP 410"
   },
   {
    "id": "boyd-32276",
@@ -369,12 +369,12 @@
    "reason": "page says \"This job has expired\""
   },
   {
-   "id": "cajun-14622",
+   "id": "aramark-674203",
    "origin": "curated",
-   "employer": "Cajun Industries",
-   "title": "HR Operations Coordinator",
-   "url": "https://talent-cajunusa.icims.com/jobs/14622/hr-operations-coordinator/job",
-   "reason": "HTTP 410"
+   "employer": "Aramark",
+   "title": "Human Resources Intern – LSU Athletic Venues and Events",
+   "url": "https://careers.aramark.com/job/human-resources-intern-lsu-lsu-athletic-venues-and-events/baton-rouge-la/674203/",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (HTTP 403)"
   },
   {
    "id": "hilcorp-6395",
@@ -385,22 +385,6 @@
    "reason": "Workday HTTP 403"
   },
   {
-   "id": "aramark-674203",
-   "origin": "curated",
-   "employer": "Aramark",
-   "title": "Human Resources Intern – LSU Athletic Venues and Events",
-   "url": "https://careers.aramark.com/job/human-resources-intern-lsu-lsu-athletic-venues-and-events/baton-rouge-la/674203/",
-   "reason": "HTTP 410"
-  },
-  {
-   "id": "cemex-62370",
-   "origin": "curated",
-   "employer": "Cemex",
-   "title": "Internship Summer 2027 Human Resources",
-   "url": "https://jobs.cemex.com/job/Houston-Internship-Summer-2027-Human-Resources-TX-77043/1432086733/",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (HTTP 403)"
-  },
-  {
    "id": "citadel-1563",
    "origin": "curated",
    "employer": "Citadel Aviation / Citadel Completions",
@@ -409,11 +393,19 @@
    "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
-   "id": "doug-hr-assistant",
+   "id": "phillips-2027",
    "origin": "curated",
-   "employer": "Doug Ashy Building Materials",
-   "title": "Human Resources Assistant",
-   "url": "https://dougashy.com/careers/?jobId=6ebf71b1-77bc-5934-617c-e5a672b1f95e",
+   "employer": "Phillips 66",
+   "title": "2027 University Undergraduate Intern – Human Resources",
+   "url": "https://careers.phillips66.com/job/Houston-2027-University-Undergraduate-Intern-Human-Resources-TX-77042/1420108400/",
+   "reason": "page says \"this position has been filled\""
+  },
+  {
+   "id": "cbt-hr-assistant",
+   "origin": "curated",
+   "employer": "Children’s Behavioral Therapy",
+   "title": "HR Assistant",
+   "url": "https://childrensbehavioraltherapy.com/careers/",
    "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
@@ -433,12 +425,12 @@
    "reason": "redirected to https://easyapply.co/apply/invalidjob"
   },
   {
-   "id": "olin-15734",
+   "id": "slb-19650",
    "origin": "curated",
-   "employer": "Olin Corporation",
-   "title": "Human Resources Intern – 2027",
-   "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=OLIN&cws=47&rid=15734",
-   "reason": "page says \"This job has moved or is no longer available\""
+   "employer": "SLB",
+   "title": "HR Intern",
+   "url": "https://apply.slb.com/careers?query=HR+Intern&start=0&pid=563499734207380&sort_by=relevance",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
    "id": "olin-15705",
@@ -449,12 +441,12 @@
    "reason": "page says \"This job has moved or is no longer available\""
   },
   {
-   "id": "slb-19650",
+   "id": "olin-15734",
    "origin": "curated",
-   "employer": "SLB",
-   "title": "HR Intern",
-   "url": "https://apply.slb.com/careers?query=HR+Intern&start=0&pid=563499734207380&sort_by=relevance",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
+   "employer": "Olin Corporation",
+   "title": "Human Resources Intern – 2027",
+   "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=OLIN&cws=47&rid=15734",
+   "reason": "page says \"This job has moved or is no longer available\""
   },
   {
    "id": "olin-15674",
@@ -463,6 +455,14 @@
    "title": "Learning and Development Intern",
    "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=OLIN&cws=47&rid=15674",
    "reason": "page says \"This job has moved or is no longer available\""
+  },
+  {
+   "id": "doug-hr-assistant",
+   "origin": "curated",
+   "employer": "Doug Ashy Building Materials",
+   "title": "Human Resources Assistant",
+   "url": "https://dougashy.com/careers/?jobId=6ebf71b1-77bc-5934-617c-e5a672b1f95e",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
    "id": "woodside-21642",
@@ -489,14 +489,6 @@
    "reason": "HTTP 404"
   },
   {
-   "id": "coffee-11243",
-   "origin": "curated",
-   "employer": "Community Coffee",
-   "title": "Sr. Change Management Specialist",
-   "url": "https://jobs.dayforcehcm.com/en-US/communitycoffee/CANDIDATEPORTAL/jobs/11243",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
-  },
-  {
    "id": "ceva-talent",
    "origin": "curated",
    "employer": "CEVA Logistics",
@@ -513,6 +505,14 @@
    "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Senior-Human-Resources-Business-Partner-Houston,-TX-TX-77001/584951-en_GB/)"
   },
   {
+   "id": "ceva-learning",
+   "origin": "curated",
+   "employer": "CEVA Logistics",
+   "title": "Talent Development & Learning Manager",
+   "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/1419392133/",
+   "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/586060-en_GB/)"
+  },
+  {
    "id": "methodist-jr14940",
    "origin": "curated",
    "employer": "Houston Methodist",
@@ -521,12 +521,12 @@
    "reason": "HTTP 410"
   },
   {
-   "id": "ceva-learning",
+   "id": "coffee-11243",
    "origin": "curated",
-   "employer": "CEVA Logistics",
-   "title": "Talent Development & Learning Manager",
-   "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/1419392133/",
-   "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/586060-en_GB/)"
+   "employer": "Community Coffee",
+   "title": "Sr. Change Management Specialist",
+   "url": "https://jobs.dayforcehcm.com/en-US/communitycoffee/CANDIDATEPORTAL/jobs/11243",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
    "id": "entergy-1425485100",
@@ -542,7 +542,7 @@
    "employer": "Sasol",
    "title": "L&D Specialist - Technical",
    "url": "https://jobs.sasol.com/job/Lake-Charles-L&D-Specialist-Technical/1389318133/",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (HTTP 403)"
+   "reason": "page says \"this position has been filled\""
   },
   {
    "id": "womans-manag008209",
@@ -563,33 +563,29 @@
  ],
  "items": [
   {
-   "id": "cbt-hr-assistant",
-   "title": "HR Assistant",
-   "employer": "Children’s Behavioral Therapy",
-   "location": "Beaumont, TX",
-   "area": "Beaumont area",
-   "type": "Entry level",
-   "focus": "HRM",
-   "schedule": "Full-time",
-   "fit": "Build recruiting, onboarding, employee-record, and communication skills in a small healthcare organization.",
-   "eligibility": "HR experience or knowledge is desired; communication, organization, and Microsoft Office skills. No minimum years stated in the detailed job-board listing.",
-   "url": "https://childrensbehavioraltherapy.com/careers/",
-   "source": "Employer careers page · HR Assistant",
-   "note": "Use the employer’s CV form and specify HR Assistant. Ask the employer to confirm the full qualifications.",
-   "evidenceUrl": "https://www.glassdoor.com/job-listing/human-resources-assistant-childrens-behavioral-therapy-pllc-JV_IC1139817_KO0,25_KE26,59.htm?jl=1010179657468",
+   "title": "Internship Summer 2027 Human Resources",
+   "employer": "Cemex",
+   "location": "Houston, TX",
+   "area": "Houston area",
+   "type": "Internship",
+   "focus": "Blended",
+   "schedule": "Full-time · 10 weeks",
+   "fit": "Explore learning and development, performance management, engagement, and talent acquisition through projects and presentations to business leaders.",
+   "eligibility": "At least junior standing in a relevant bachelor’s program; minimum 2.5 GPA. On-site, 40 hours per week, beginning May 2027.",
+   "url": "https://jobs.cemex.com/job/Houston-Internship-Summer-2027-Human-Resources-TX-77043/1432086733/",
+   "source": "Employer career page · 62370",
+   "id": "cemex-62370",
    "verifiedAt": "2026-09-13",
-   "verification": "Live HR Assistant row in Beaumont and CV submission form checked in browser.",
-   "applyLabel": "View opening & employer CV form",
+   "verification": "Original employer posting displays an application option.",
    "industries": [
-    "Healthcare"
+    "Construction",
+    "Manufacturing"
    ],
    "tags": [
-    "health care",
-    "behavioral health",
-    "therapy",
-    "clinic",
-    "medical",
-    "ABA"
+    "building materials",
+    "cement",
+    "concrete",
+    "aggregates"
    ],
    "tracks": [
     "undergraduate"
@@ -597,22 +593,20 @@
    "status": "open",
    "linkAuditAt": "2026-09-13",
    "skills": [
-    "recruitment",
-    "onboarding",
-    "wellness"
+    "learning and development",
+    "talent acquisition",
+    "performance management"
    ],
-   "locality": "Beaumont",
+   "locality": "Houston",
    "applicationAudience": "candidate",
    "applicationCheckedAt": "2026-09-13",
-   "applicationReviewedUrl": "https://childrensbehavioraltherapy.com/careers/",
+   "applicationReviewedUrl": "https://jobs.cemex.com/job/Houston-Internship-Summer-2027-Human-Resources-TX-77043/1432086733/",
    "origin": "curated",
-   "level": "Entry level",
+   "level": "Internship",
    "family": null,
    "workMode": "Not specified",
-   "summary": "Build recruiting, onboarding, employee-record, and communication skills in a small healthcare organization.",
-   "checkedAt": "2026-11-29",
-   "checkState": "open",
-   "lastSeenAt": "2026-11-29"
+   "summary": "Explore learning and development, performance management, engagement, and talent acquisition through projects and presentations to business leaders.",
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "goodwill-hr-assistant",
@@ -659,9 +653,9 @@
    "family": null,
    "workMode": "Not specified",
    "summary": "Support onboarding, HR records, benefits, orientation, and training materials while building employee communication skills.",
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "goodwill-navigator",
@@ -707,9 +701,9 @@
    "family": null,
    "workMode": "Not specified",
    "summary": "Use needs assessment, mentoring, goal setting, and progress evaluation to help participants develop and carry out career plans.",
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "goodwill-hvrp",
@@ -756,9 +750,9 @@
    "family": null,
    "workMode": "Not specified",
    "summary": "Build career-coaching and development skills through individualized career plans, employability assessments, and progress monitoring in the HVRP program.",
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "olin-15704",
@@ -807,9 +801,9 @@
    "family": null,
    "workMode": "Not specified",
    "summary": "Connect recruiting and onboarding with performance management, talent reviews, development planning, HR metrics, and total rewards.",
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "exxon-1416173600",
@@ -852,7 +846,7 @@
    "type": "Experienced",
    "summary": "An explicit master’s graduate pathway. Rotations span business HR, employee relations, talent acquisition, employee development, and HR programs.",
    "eligibility": "Recently completed or upcoming master’s degree, with a strong interest in HR or an HR education background. Prior HR internship or business experience preferred; no minimum years stated.",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "exxon-1420305500",
@@ -892,9 +886,9 @@
    "type": "Experienced",
    "summary": "Connects individual development plans, succession planning, early-career development, and workforce analytics to talent deployment. The employer explicitly names HRD as a relevant degree.",
    "eligibility": "Bachelor’s in HR, HRD, business, or related field required. Master’s degree and 3–5 years of relevant professional experience preferred.",
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "exxon-1397449900",
@@ -935,7 +929,7 @@
    "type": "Experienced",
    "summary": "Applies organizational diagnosis, change management, organization design, and team effectiveness to enterprise performance. Suits graduates with prior OD consulting or implementation experience.",
    "eligibility": "Related bachelor’s and 4+ years in organization design, OD, or HR strategy in large matrixed organizations. Organization diagnostics/design experience required; related master’s and Prosci certification preferred.",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "methodist-jr15385",
@@ -975,9 +969,9 @@
    "type": "Experienced",
    "summary": "Uses analytical reporting, data integrity, workflow analysis, and recommendations within compensation. Relevant to graduates building a quantitative HR specialization.",
    "eligibility": "Bachelor’s or four additional years of experience in lieu of degree. Three years in project management, IT, business intelligence, decision science, or related work required. HR/project-management certification preferred.",
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "methodist-jr14522",
@@ -1017,9 +1011,9 @@
    "type": "Experienced",
    "summary": "Combines conflict resolution, manager consultation, workforce analysis, and performance-appraisal training. A professional HR partner pathway for graduates with prior HR experience.",
    "eligibility": "Bachelor’s and four years of HR experience, including at least three years at a higher level in employee/labor relations, organizational consulting, recruitment, compensation, or benefits. HR certification preferred.",
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "christus-386558",
@@ -1059,9 +1053,9 @@
    "type": "Experienced",
    "summary": "A practice-focused pathway for experienced LHRD graduates: employee relations, workforce engagement, talent and performance management, and HR service improvement.",
    "eligibility": "Associate degree listed; 4+ years of HR experience preferred. The employer does not require a master’s degree. Professional HR partnership, data analysis, and manager advising are central to the role.",
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open",
-   "lastSeenAt": "2026-11-29"
+   "lastSeenAt": "2026-11-30"
   },
   {
    "id": "auto-state-of-louisiana-human-resources-director-d-baton-rouge",
@@ -1089,7 +1083,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-25",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-state-of-louisiana-human-resources-analyst-c-or-human-resources-specialist-baton-rouge",
@@ -1117,7 +1113,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-25",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-hewlett-packard-enterprise-l-d-delivery-specialist-ii-houston",
@@ -1144,7 +1142,7 @@
    "source": "Hewlett Packard Enterprise job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-27",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1172,7 +1170,7 @@
    "source": "ExxonMobil job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-20",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1201,7 +1199,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-19",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-harris-county-training-specialist-houston",
@@ -1229,7 +1229,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-19",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-dow-benefits-senior-counsel-houston",
@@ -1256,7 +1258,7 @@
    "source": "Dow job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-18",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1285,7 +1287,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-18",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-cemex-professional-talent-development-corporate-houston",
@@ -1312,10 +1316,8 @@
    "source": "Cemex job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-28",
-   "verifiedAt": null,
-   "checkedAt": "2026-11-29",
-   "checkState": "unknown"
+   "lastSeenAt": "2026-11-30",
+   "verifiedAt": null
   },
   {
    "id": "auto-exxonmobil-learning-development-training-advisor-expert-spring",
@@ -1342,7 +1344,7 @@
    "source": "ExxonMobil job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-14",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1370,37 +1372,7 @@
    "source": "Cemex job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-28",
-   "verifiedAt": null,
-   "checkedAt": "2026-11-29",
-   "checkState": "unknown"
-  },
-  {
-   "id": "auto-state-of-louisiana-human-resources-analyst-c-specialist-ohc-training-admin-baton-rouge",
-   "origin": "crawled",
-   "title": "Human Resources Analyst C - Specialist (OHC Training & Admin)",
-   "employer": "State of Louisiana",
-   "location": "Baton Rouge, LA",
-   "locality": "Baton Rouge",
-   "area": "Baton Rouge area",
-   "type": "Experienced",
-   "level": "Professional",
-   "family": "learning",
-   "focus": "HRD",
-   "tracks": [
-    "graduate"
-   ],
-   "workMode": "Not specified",
-   "salary": "$4,213.73–$7,518 per month",
-   "deadlineISO": "2026-11-29",
-   "deadline": "2026-11-29",
-   "postedAt": "2026-11-12",
-   "summary": "Keep Louisiana Moving Through Smarter Hiring NEOGOV OHC Training | Recruitment Systems | Staffing Operations The Louisiana Department of Transportation and Development (DOTD) is seeking an experienced and motivated Human Resources Analyst C/Specialist to join the Headquarters…",
-   "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5548001-0",
-   "source": "State of Louisiana job board (neogov)",
-   "status": "open",
-   "firstSeenAt": "2026-11-13",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1428,7 +1400,7 @@
    "source": "ExxonMobil job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-17",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1456,7 +1428,7 @@
    "source": "ExxonMobil job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-12",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1484,7 +1456,7 @@
    "source": "Boyd Gaming job board (smartrecruiters)",
    "status": "open",
    "firstSeenAt": "2026-11-11",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1512,7 +1484,7 @@
    "source": "ExxonMobil job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1541,7 +1513,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-10",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-exxonmobil-employee-services-advisor-advanced-baton-rouge-baton-rouge",
@@ -1568,9 +1542,9 @@
    "source": "ExxonMobil job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null,
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open"
   },
   {
@@ -1598,7 +1572,7 @@
    "source": "Hewlett Packard Enterprise job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1627,35 +1601,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-04",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
-  },
-  {
-   "id": "auto-harris-county-chief-human-resources-officer-houston",
-   "origin": "crawled",
-   "title": "Chief Human Resources Officer",
-   "employer": "Harris County",
-   "location": "Houston, TX",
-   "locality": "Houston",
-   "area": "Houston area",
-   "type": "Experienced",
-   "level": "Director",
-   "family": "relations",
-   "focus": "HRM",
-   "tracks": [
-    "graduate"
-   ],
-   "workMode": "Not specified",
-   "salary": "$174,304–$174,304 per year",
-   "deadlineISO": "2026-11-29",
-   "deadline": "2026-11-29",
-   "postedAt": "2026-10-29",
-   "summary": "Position Overview The Harris County Tax Assessor-Collector is seeking an experienced, transformational, and people-focused Chief Human Resources Officer (CHRO) to serve as the executive leader responsible for building and advancing a modern human resources function that…",
-   "url": "https://www.governmentjobs.com/careers/harriscountytx/jobs/5534514-0",
-   "source": "Harris County job board (neogov)",
-   "status": "open",
-   "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-state-of-louisiana-policy-training-coordinator-1-baton-rouge",
@@ -1683,7 +1631,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-04",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-hewlett-packard-enterprise-career-development-program-manager-talent-center-of-excellen-spring",
@@ -1710,7 +1660,7 @@
    "source": "Hewlett Packard Enterprise job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1739,7 +1689,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-04",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-marathon-petroleum-intern-co-op-human-resources-summer-2027-garyville",
@@ -1766,7 +1718,7 @@
    "source": "Marathon Petroleum job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1795,7 +1747,9 @@
    "status": "open",
    "firstSeenAt": "2026-11-04",
    "lastSeenAt": "2026-11-29",
-   "verifiedAt": null
+   "verifiedAt": null,
+   "checkedAt": "2026-11-30",
+   "checkState": "unknown"
   },
   {
    "id": "auto-hilcorp-energy-company-26-744-u-compensation-benefits-business-analyst-houston",
@@ -1822,7 +1776,7 @@
    "source": "Hilcorp Energy Company job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-13",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1850,7 +1804,7 @@
    "source": "Ochsner Health job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-21",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1878,7 +1832,7 @@
    "source": "Ochsner Health job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-12",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1906,7 +1860,7 @@
    "source": "Ochsner Health job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-12",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1934,7 +1888,7 @@
    "source": "Shell job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-21",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1962,7 +1916,7 @@
    "source": "Baker Hughes job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -1990,7 +1944,7 @@
    "source": "Westlake job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2018,7 +1972,7 @@
    "source": "Westlake job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2046,7 +2000,7 @@
    "source": "Westlake job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-10",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2074,7 +2028,7 @@
    "source": "Occidental job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2102,7 +2056,7 @@
    "source": "Occidental job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2130,7 +2084,7 @@
    "source": "Hewlett Packard Enterprise job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2158,7 +2112,7 @@
    "source": "Hewlett Packard Enterprise job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2186,7 +2140,7 @@
    "source": "Hewlett Packard Enterprise job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2214,7 +2168,7 @@
    "source": "Hewlett Packard Enterprise job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-16",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2242,7 +2196,7 @@
    "source": "Hewlett Packard Enterprise job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2270,7 +2224,7 @@
    "source": "Phillips 66 job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-19",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2298,7 +2252,7 @@
    "source": "Entergy job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-04",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2326,7 +2280,7 @@
    "source": "Entergy job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-12",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2354,7 +2308,7 @@
    "source": "Entergy job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-18",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2382,7 +2336,7 @@
    "source": "Entergy job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-05",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2410,7 +2364,7 @@
    "source": "Entergy job board (successfactors)",
    "status": "open",
    "firstSeenAt": "2026-11-12",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null
   },
   {
@@ -2438,9 +2392,9 @@
    "source": "Ochsner Health job board (workday)",
    "status": "open",
    "firstSeenAt": "2026-11-10",
-   "lastSeenAt": "2026-11-29",
+   "lastSeenAt": "2026-11-30",
    "verifiedAt": null,
-   "checkedAt": "2026-11-29",
+   "checkedAt": "2026-11-30",
    "checkState": "open"
   }
  ]
