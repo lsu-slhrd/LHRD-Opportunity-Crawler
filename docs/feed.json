@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T00:28:11.460Z",
+ "generatedAt": "2026-12-08T22:18:22.696Z",
  "schemaVersion": 1,
  "cities": [
   "Houston",
@@ -62,12 +62,12 @@
   "od": "Organizational Development and Change"
  },
  "counts": {
-  "total": 51,
-  "curated": 8,
-  "crawled": 43,
-  "removed": 30,
-  "undergraduate": 8,
-  "graduate": 43
+  "total": 56,
+  "curated": 11,
+  "crawled": 45,
+  "removed": 26,
+  "undergraduate": 11,
+  "graduate": 45
  },
  "sources": [
   {
@@ -78,7 +78,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://hec.wd5.myworkdayjobs.com/wday/cxs/hec/Hilcorp_Energy_Company/jobs",
-   "seconds": 5.1
+   "seconds": 2.2
   },
   {
    "employer": "LSU",
@@ -88,7 +88,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://lsu.wd1.myworkdayjobs.com/wday/cxs/lsu/LSU/jobs",
-   "seconds": 3.3
+   "seconds": 2.1
   },
   {
    "employer": "Ochsner Health",
@@ -98,7 +98,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://ochsner.wd1.myworkdayjobs.com/wday/cxs/ochsner/Ochsner/jobs",
-   "seconds": 2.1
+   "seconds": 4.4
   },
   {
    "employer": "Shell",
@@ -108,7 +108,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
-   "seconds": 2.9
+   "seconds": 2.8
   },
   {
    "employer": "Chevron",
@@ -128,7 +128,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://dow.wd1.myworkdayjobs.com/wday/cxs/dow/ExternalCareers/jobs",
-   "seconds": 13.9
+   "seconds": 2.1
   },
   {
    "employer": "Baker Hughes",
@@ -148,7 +148,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://westlake.wd1.myworkdayjobs.com/wday/cxs/westlake/Westlake/jobs",
-   "seconds": 2.1
+   "seconds": 4.8
   },
   {
    "employer": "Marathon Petroleum",
@@ -168,7 +168,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://oxy.wd5.myworkdayjobs.com/wday/cxs/oxy/Corporate/jobs",
-   "seconds": 2.1
+   "seconds": 5.1
   },
   {
    "employer": "Sysco",
@@ -194,31 +194,31 @@
    "employer": "Boyd Gaming",
    "adapter": "smartrecruiters",
    "ok": true,
-   "fetched": 202,
-   "hr": 22,
+   "fetched": 198,
+   "hr": 19,
    "inCorridor": 1,
    "error": null,
-   "seconds": 1.2
+   "seconds": 0.9
   },
   {
    "employer": "Phillips 66",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 50,
+   "fetched": 56,
    "hr": 2,
    "inCorridor": 2,
    "error": null,
-   "seconds": 3.8
+   "seconds": 3.2
   },
   {
    "employer": "Cemex",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 345,
-   "hr": 32,
+   "fetched": 336,
+   "hr": 31,
    "inCorridor": 3,
    "error": null,
-   "seconds": 50.8
+   "seconds": 33.3
   },
   {
    "employer": "Woodside Energy",
@@ -228,27 +228,27 @@
    "hr": 2,
    "inCorridor": 0,
    "error": null,
-   "seconds": 1.7
+   "seconds": 2
   },
   {
    "employer": "ExxonMobil",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 491,
-   "hr": 19,
-   "inCorridor": 4,
+   "fetched": 487,
+   "hr": 18,
+   "inCorridor": 3,
    "error": null,
-   "seconds": 17.9
+   "seconds": 14.4
   },
   {
    "employer": "Arkema",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 72,
+   "fetched": 75,
    "hr": 5,
    "inCorridor": 0,
    "error": null,
-   "seconds": 13.4
+   "seconds": 11.6
   },
   {
    "employer": "Sasol",
@@ -258,27 +258,27 @@
    "hr": 3,
    "inCorridor": 0,
    "error": null,
-   "seconds": 10.8
+   "seconds": 10.2
   },
   {
    "employer": "Entergy",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 362,
+   "fetched": 355,
    "hr": 7,
    "inCorridor": 5,
    "error": null,
-   "seconds": 12.4
+   "seconds": 10.2
   },
   {
    "employer": "State of Louisiana",
    "adapter": "neogov",
    "ok": true,
-   "fetched": 605,
-   "hr": 12,
-   "inCorridor": 8,
+   "fetched": 613,
+   "hr": 14,
+   "inCorridor": 10,
    "error": null,
-   "seconds": 1.1
+   "seconds": 2.8
   },
   {
    "employer": "City of New Orleans",
@@ -288,7 +288,7 @@
    "hr": 1,
    "inCorridor": 1,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.9
   },
   {
    "employer": "City of Houston",
@@ -298,7 +298,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "employer": "Harris County",
@@ -308,7 +308,7 @@
    "hr": 2,
    "inCorridor": 2,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   {
    "employer": "Jefferson Parish",
@@ -318,7 +318,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "employer": "City of Kenner",
@@ -338,7 +338,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": null,
-   "seconds": 3.8
+   "seconds": 4.2
   },
   {
    "employer": "Arc of Greater New Orleans",
@@ -348,7 +348,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   }
  ],
  "removed": [
@@ -377,20 +377,12 @@
    "reason": "HTTP 410"
   },
   {
-   "id": "phillips-2027",
+   "id": "aramark-674203",
    "origin": "curated",
-   "employer": "Phillips 66",
-   "title": "2027 University Undergraduate Intern – Human Resources",
-   "url": "https://careers.phillips66.com/job/Houston-2027-University-Undergraduate-Intern-Human-Resources-TX-77042/1420108400/",
-   "reason": "page says \"this position has been filled\""
-  },
-  {
-   "id": "citadel-1563",
-   "origin": "curated",
-   "employer": "Citadel Aviation / Citadel Completions",
-   "title": "HR Coordinator",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2da3850d-62c9-4de2-af31-2c8943b68b0d&jobId=520716",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
+   "employer": "Aramark",
+   "title": "Human Resources Intern – LSU Athletic Venues and Events",
+   "url": "https://careers.aramark.com/job/human-resources-intern-lsu-lsu-athletic-venues-and-events/baton-rouge-la/674203/",
+   "reason": "HTTP 410"
   },
   {
    "id": "doug-hr-assistant",
@@ -401,6 +393,22 @@
    "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
+   "id": "citadel-1563",
+   "origin": "curated",
+   "employer": "Citadel Aviation / Citadel Completions",
+   "title": "HR Coordinator",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2da3850d-62c9-4de2-af31-2c8943b68b0d&jobId=520716",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
+  },
+  {
+   "id": "phillips-2027",
+   "origin": "curated",
+   "employer": "Phillips 66",
+   "title": "2027 University Undergraduate Intern – Human Resources",
+   "url": "https://careers.phillips66.com/job/Houston-2027-University-Undergraduate-Intern-Human-Resources-TX-77042/1420108400/",
+   "reason": "page says \"this position has been filled\""
+  },
+  {
    "id": "arcgno-recruitment",
    "origin": "curated",
    "employer": "Arc of Greater New Orleans",
@@ -409,52 +417,12 @@
    "reason": "redirected to https://ats.rippling.com/arcgno-jobs/jobs?rr_message=job_not_found"
   },
   {
-   "id": "goodwill-hr-assistant",
-   "origin": "curated",
-   "employer": "Goodwill Industries of Southeastern Louisiana",
-   "title": "Human Resources Assistant (Bilingual-Spanish)",
-   "url": "https://easyapply.co/a/8d31a778-1b76-4df4-8729-4da6aa3f4273",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (HTTP 403)"
-  },
-  {
    "id": "goodwill-outreach",
    "origin": "curated",
    "employer": "Goodwill Industries of Southeastern Louisiana",
    "title": "Career and Outreach Specialist – Workforce Services",
    "url": "https://easyapply.co/a/92b727be-2cb7-4afd-8527-7085b844c736",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (HTTP 403)"
-  },
-  {
-   "id": "goodwill-hvrp",
-   "origin": "curated",
-   "employer": "Goodwill Industries of Southeastern Louisiana",
-   "title": "Career Navigator – HVRP",
-   "url": "https://easyapply.co/a/dbc59bc7-8e6d-4ba6-b18b-706246f5f830",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (HTTP 403)"
-  },
-  {
-   "id": "goodwill-navigator",
-   "origin": "curated",
-   "employer": "Goodwill Industries of Southeastern Louisiana",
-   "title": "Career Navigator – Workforce Services",
-   "url": "https://easyapply.co/a/24472510-ea59-4a0a-a9ac-3507ea8b17c2",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (HTTP 403)"
-  },
-  {
-   "id": "woodside-21642",
-   "origin": "curated",
-   "employer": "Woodside Energy",
-   "title": "Early Career Pathways – Human Resources Internship",
-   "url": "https://careers.woodside.com.au/job/Early-Career-Pathways-Human-Resources-Internship-TX-77056/1366719766/",
-   "reason": "page says \"this position has been filled\""
-  },
-  {
-   "id": "slb-19650",
-   "origin": "curated",
-   "employer": "SLB",
-   "title": "HR Intern",
-   "url": "https://apply.slb.com/careers?query=HR+Intern&start=0&pid=563499734207380&sort_by=relevance",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
+   "reason": "redirected to https://easyapply.co/apply/invalidjob"
   },
   {
    "id": "olin-15704",
@@ -481,12 +449,36 @@
    "reason": "page says \"This job has moved or is no longer available\""
   },
   {
+   "id": "slb-19650",
+   "origin": "curated",
+   "employer": "SLB",
+   "title": "HR Intern",
+   "url": "https://apply.slb.com/careers?query=HR+Intern&start=0&pid=563499734207380&sort_by=relevance",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
+  },
+  {
    "id": "olin-15674",
    "origin": "curated",
    "employer": "Olin Corporation",
    "title": "Learning and Development Intern",
    "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=OLIN&cws=47&rid=15674",
    "reason": "page says \"This job has moved or is no longer available\""
+  },
+  {
+   "id": "woodside-21642",
+   "origin": "curated",
+   "employer": "Woodside Energy",
+   "title": "Early Career Pathways – Human Resources Internship",
+   "url": "https://careers.woodside.com.au/job/Early-Career-Pathways-Human-Resources-Internship-TX-77056/1366719766/",
+   "reason": "page says \"this position has been filled\""
+  },
+  {
+   "id": "ceva-learning",
+   "origin": "curated",
+   "employer": "CEVA Logistics",
+   "title": "Talent Development & Learning Manager",
+   "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/1419392133/",
+   "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/586060-en_GB/)"
   },
   {
    "id": "ceva-hrbp",
@@ -505,22 +497,6 @@
    "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Management-Director-TX-77001/574931-en_GB/)"
   },
   {
-   "id": "arkema-1401455133",
-   "origin": "curated",
-   "employer": "Arkema",
-   "title": "Human Resources Manager",
-   "url": "https://jobs.arkema.com/job/Beaumont-Human-Resources-Manager-Job-TX-77657/1401455133/",
-   "reason": "page says \"this position has been filled\""
-  },
-  {
-   "id": "ceva-learning",
-   "origin": "curated",
-   "employer": "CEVA Logistics",
-   "title": "Talent Development & Learning Manager",
-   "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/1419392133/",
-   "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/586060-en_GB/)"
-  },
-  {
    "id": "coffee-11243",
    "origin": "curated",
    "employer": "Community Coffee",
@@ -529,36 +505,20 @@
    "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
+   "id": "arkema-1401455133",
+   "origin": "curated",
+   "employer": "Arkema",
+   "title": "Human Resources Manager",
+   "url": "https://jobs.arkema.com/job/Beaumont-Human-Resources-Manager-Job-TX-77657/1401455133/",
+   "reason": "page says \"this position has been filled\""
+  },
+  {
    "id": "ochsner-274483",
    "origin": "curated",
    "employer": "Ochsner Health",
    "title": "Sr TA Recruiter - Nursing",
    "url": "https://careers.ochsner.org/job/new-orleans/sr-ta-recruiter-nursing/47519/100523014848",
    "reason": "HTTP 404"
-  },
-  {
-   "id": "methodist-jr14940",
-   "origin": "curated",
-   "employer": "Houston Methodist",
-   "title": "Sr HR Generalist",
-   "url": "https://www.houstonmethodistcareers.org/job/119347/sr-hr-generalist-human-resources-houston-methodist-willowbrook-hospital/",
-   "reason": "HTTP 410"
-  },
-  {
-   "id": "aramark-674203",
-   "origin": "curated",
-   "employer": "Aramark",
-   "title": "Human Resources Intern – LSU Athletic Venues and Events",
-   "url": "https://careers.aramark.com/job/human-resources-intern-lsu-lsu-athletic-venues-and-events/baton-rouge-la/674203/",
-   "reason": "HTTP 410"
-  },
-  {
-   "id": "entergy-1425485100",
-   "origin": "curated",
-   "employer": "Entergy",
-   "title": "Lead HR Business Partner (Nuclear)",
-   "url": "https://jobs.entergy.com/job/St_-Francisville-Lead-HR-Business-Partner-%28Nuclear%29-Loui/1425485100/",
-   "reason": "page says \"posting has expired\""
   },
   {
    "id": "sasol-1389318133",
@@ -577,12 +537,12 @@
    "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
-   "id": "auto-hilcorp-energy-company-26-744-u-compensation-benefits-business-analyst-houston",
-   "origin": "crawled",
-   "employer": "Hilcorp Energy Company",
-   "title": "26-744.U - Compensation & Benefits Business Analyst",
-   "url": "https://hec.wd5.myworkdayjobs.com/en-US/Hilcorp_Energy_Company/job/Houston-TX/XMLNAME-26-744U---Compensation---Benefits-Business-Analyst_R006535-1",
-   "reason": "Workday HTTP 403"
+   "id": "entergy-1425485100",
+   "origin": "curated",
+   "employer": "Entergy",
+   "title": "Lead HR Business Partner (Nuclear)",
+   "url": "https://jobs.entergy.com/job/St_-Francisville-Lead-HR-Business-Partner-%28Nuclear%29-Loui/1425485100/",
+   "reason": "page says \"posting has expired\""
   },
   {
    "id": "laitram-8409",
@@ -591,6 +551,14 @@
    "title": "Employee Development Specialist - People & Culture",
    "url": "https://jobs.laitram.com/en_US/JobsLaitram/JobDetail/Employee-Development-Specialist-People-Culture/8409",
    "reason": "HTTP 404"
+  },
+  {
+   "id": "methodist-jr14940",
+   "origin": "curated",
+   "employer": "Houston Methodist",
+   "title": "Sr HR Generalist",
+   "url": "https://www.houstonmethodistcareers.org/job/119347/sr-hr-generalist-human-resources-houston-methodist-willowbrook-hospital/",
+   "reason": "HTTP 410"
   }
  ],
  "items": [
@@ -688,6 +656,152 @@
    "family": null,
    "workMode": "Not specified",
    "summary": "Build recruiting, onboarding, employee-record, and communication skills in a small healthcare organization.",
+   "checkedAt": "2026-12-08",
+   "checkState": "open",
+   "lastSeenAt": "2026-12-08"
+  },
+  {
+   "id": "goodwill-hr-assistant",
+   "title": "Human Resources Assistant (Bilingual-Spanish)",
+   "employer": "Goodwill Industries of Southeastern Louisiana",
+   "area": "New Orleans area",
+   "locality": "New Orleans",
+   "location": "New Orleans, LA",
+   "focus": "Blended",
+   "fit": "Support onboarding, HR records, benefits, orientation, and training materials while building employee communication skills.",
+   "eligibility": "English/Spanish fluency required. High school diploma and 1–2 years in HR, office administration, or a related field; related college degree preferred.",
+   "url": "https://easyapply.co/a/8d31a778-1b76-4df4-8729-4da6aa3f4273",
+   "industries": [
+    "Nonprofit",
+    "Workforce development"
+   ],
+   "tags": [
+    "retail",
+    "community",
+    "non profit"
+   ],
+   "skills": [
+    "onboarding",
+    "training materials",
+    "benefits",
+    "Spanish"
+   ],
+   "type": "Entry level",
+   "schedule": "Full-time",
+   "tracks": [
+    "undergraduate"
+   ],
+   "status": "open",
+   "verifiedAt": "2026-09-13",
+   "linkAuditAt": "2026-09-13",
+   "verification": "Original employer posting and application route checked September 13, 2026.",
+   "source": "Original employer career posting",
+   "note": "Early-career support role requiring prior office experience; not a zero-experience position.",
+   "applicationAudience": "candidate",
+   "applicationCheckedAt": "2026-09-13",
+   "applicationReviewedUrl": "https://easyapply.co/a/8d31a778-1b76-4df4-8729-4da6aa3f4273",
+   "origin": "curated",
+   "level": "Entry level",
+   "family": null,
+   "workMode": "Not specified",
+   "summary": "Support onboarding, HR records, benefits, orientation, and training materials while building employee communication skills.",
+   "checkedAt": "2026-12-08",
+   "checkState": "open",
+   "lastSeenAt": "2026-12-08"
+  },
+  {
+   "id": "goodwill-navigator",
+   "title": "Career Navigator – Workforce Services",
+   "employer": "Goodwill Industries of Southeastern Louisiana",
+   "area": "New Orleans area",
+   "locality": "New Orleans",
+   "location": "New Orleans, LA",
+   "focus": "HRD",
+   "fit": "Use needs assessment, mentoring, goal setting, and progress evaluation to help participants develop and carry out career plans.",
+   "eligibility": "Bachelor’s degree OR one year in employment counseling, human services, criminal justice, social work, placement, or public administration. Own transportation, valid license, insurance, and OMV clearance required.",
+   "url": "https://easyapply.co/a/24472510-ea59-4a0a-a9ac-3507ea8b17c2",
+   "industries": [
+    "Nonprofit",
+    "Workforce development"
+   ],
+   "tags": [
+    "career services",
+    "community",
+    "non profit"
+   ],
+   "skills": [
+    "career coaching",
+    "mentoring",
+    "needs assessment",
+    "career planning"
+   ],
+   "type": "Entry level",
+   "schedule": "Full-time",
+   "tracks": [
+    "undergraduate"
+   ],
+   "status": "open",
+   "verifiedAt": "2026-09-13",
+   "linkAuditAt": "2026-09-13",
+   "verification": "Original employer posting and application route checked September 13, 2026.",
+   "source": "Original employer career posting",
+   "applicationAudience": "candidate",
+   "applicationCheckedAt": "2026-09-13",
+   "applicationReviewedUrl": "https://easyapply.co/a/24472510-ea59-4a0a-a9ac-3507ea8b17c2",
+   "origin": "curated",
+   "level": "Entry level",
+   "family": null,
+   "workMode": "Not specified",
+   "summary": "Use needs assessment, mentoring, goal setting, and progress evaluation to help participants develop and carry out career plans.",
+   "checkedAt": "2026-12-08",
+   "checkState": "open",
+   "lastSeenAt": "2026-12-08"
+  },
+  {
+   "id": "goodwill-hvrp",
+   "title": "Career Navigator – HVRP",
+   "employer": "Goodwill Industries of Southeastern Louisiana",
+   "area": "New Orleans area",
+   "locality": "New Orleans",
+   "location": "New Orleans, LA",
+   "focus": "HRD",
+   "fit": "Build career-coaching and development skills through individualized career plans, employability assessments, and progress monitoring in the HVRP program.",
+   "eligibility": "Bachelor’s degree OR one year in employment counseling, human services, criminal justice, social work, placement, or public administration. Own transportation, valid license, insurance, and OMV clearance required.",
+   "url": "https://easyapply.co/a/dbc59bc7-8e6d-4ba6-b18b-706246f5f830",
+   "industries": [
+    "Nonprofit",
+    "Workforce development"
+   ],
+   "tags": [
+    "career services",
+    "community",
+    "non profit",
+    "veterans"
+   ],
+   "skills": [
+    "career coaching",
+    "mentoring",
+    "needs assessment",
+    "career planning"
+   ],
+   "type": "Entry level",
+   "schedule": "Full-time",
+   "tracks": [
+    "undergraduate"
+   ],
+   "status": "open",
+   "verifiedAt": "2026-09-13",
+   "linkAuditAt": "2026-09-13",
+   "verification": "Original employer posting and application route checked September 13, 2026.",
+   "source": "Original employer career posting",
+   "applicationAudience": "candidate",
+   "applicationCheckedAt": "2026-09-13",
+   "applicationReviewedUrl": "https://easyapply.co/a/dbc59bc7-8e6d-4ba6-b18b-706246f5f830",
+   "origin": "curated",
+   "level": "Entry level",
+   "family": null,
+   "workMode": "Not specified",
+   "summary": "Build career-coaching and development skills through individualized career plans, employability assessments, and progress monitoring in the HVRP program.",
    "checkedAt": "2026-12-08",
    "checkState": "open",
    "lastSeenAt": "2026-12-08"
@@ -945,6 +1059,62 @@
    "checkedAt": "2026-12-08",
    "checkState": "open",
    "lastSeenAt": "2026-12-08"
+  },
+  {
+   "id": "auto-state-of-louisiana-human-resources-analyst-a-b-c-specialist-baton-rouge",
+   "origin": "crawled",
+   "title": "Human Resources Analyst A/B/C/Specialist",
+   "employer": "State of Louisiana",
+   "location": "Baton Rouge, LA",
+   "locality": "Baton Rouge",
+   "area": "Baton Rouge area",
+   "type": "Experienced",
+   "level": "Professional",
+   "family": "relations",
+   "focus": "HRM",
+   "tracks": [
+    "graduate"
+   ],
+   "workMode": "Not specified",
+   "salary": "$20.2–$35.4 per hour",
+   "deadlineISO": "2026-12-13",
+   "deadline": "2026-12-13",
+   "postedAt": "2026-12-08",
+   "summary": "Help Louisiana’s public safety agencies make informed decisions about pay, positions, and personnel actions. As an HR Business Partner in the Department of Public Safety’s Human Resources Business Partner Section, you’ll advise agency leaders and managers on compensation,…",
+   "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5571906-0",
+   "source": "State of Louisiana job board (neogov)",
+   "status": "open",
+   "firstSeenAt": "2026-12-08",
+   "lastSeenAt": "2026-12-08",
+   "verifiedAt": null
+  },
+  {
+   "id": "auto-state-of-louisiana-workforce-development-technical-specialist-baton-rouge",
+   "origin": "crawled",
+   "title": "WORKFORCE DEVELOPMENT TECHNICAL SPECIALIST",
+   "employer": "State of Louisiana",
+   "location": "Baton Rouge, LA",
+   "locality": "Baton Rouge",
+   "area": "Baton Rouge area",
+   "type": "Experienced",
+   "level": "Professional",
+   "family": "relations",
+   "focus": "HRM",
+   "tracks": [
+    "graduate"
+   ],
+   "workMode": "Not specified",
+   "salary": "$4,099–$8,044 per month",
+   "deadlineISO": "2026-12-13",
+   "deadline": "2026-12-13",
+   "postedAt": "2026-12-08",
+   "summary": "Office of Management and Finance Division: Monitoring Location: East Baton Rouge Parish Louisiana Works transforms lives and drives prosperity by putting people at the center of everything we do. We provide one seamless door where individualized solutions create new…",
+   "url": "https://www.governmentjobs.com/careers/louisiana/jobs/5571818-0",
+   "source": "State of Louisiana job board (neogov)",
+   "status": "open",
+   "firstSeenAt": "2026-12-08",
+   "lastSeenAt": "2026-12-08",
+   "verifiedAt": null
   },
   {
    "id": "auto-state-of-louisiana-human-resources-specialist-title-vii-grievance-baton-rouge",
