@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T05:01:06.894Z",
+ "generatedAt": "2026-12-16T20:15:51.349Z",
  "schemaVersion": 1,
  "cities": [
   "Houston",
@@ -65,7 +65,7 @@
   "total": 48,
   "curated": 10,
   "crawled": 38,
-  "removed": 28,
+  "removed": 27,
   "undergraduate": 9,
   "graduate": 39
  },
@@ -78,7 +78,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://hec.wd5.myworkdayjobs.com/wday/cxs/hec/Hilcorp_Energy_Company/jobs",
-   "seconds": 2.1
+   "seconds": 2.2
   },
   {
    "employer": "LSU",
@@ -88,7 +88,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://lsu.wd1.myworkdayjobs.com/wday/cxs/lsu/LSU/jobs",
-   "seconds": 17.1
+   "seconds": 6.2
   },
   {
    "employer": "Ochsner Health",
@@ -108,7 +108,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
-   "seconds": 2.7
+   "seconds": 3.5
   },
   {
    "employer": "Chevron",
@@ -128,7 +128,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://dow.wd1.myworkdayjobs.com/wday/cxs/dow/ExternalCareers/jobs",
-   "seconds": 2.1
+   "seconds": 12.4
   },
   {
    "employer": "Baker Hughes",
@@ -138,7 +138,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://bakerhughes.wd5.myworkdayjobs.com/wday/cxs/bakerhughes/BakerHughes/jobs",
-   "seconds": 2.1
+   "seconds": 2.2
   },
   {
    "employer": "Westlake",
@@ -158,7 +158,7 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://mpc.wd1.myworkdayjobs.com/wday/cxs/mpc/MPCCareers/jobs",
-   "seconds": 2.1
+   "seconds": 2.2
   },
   {
    "employer": "Occidental",
@@ -188,37 +188,37 @@
    "hr": 0,
    "inCorridor": 0,
    "error": "HTTP 429 from https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
-   "seconds": 10.8
+   "seconds": 11.9
   },
   {
    "employer": "Boyd Gaming",
    "adapter": "smartrecruiters",
    "ok": true,
-   "fetched": 201,
+   "fetched": 202,
    "hr": 20,
    "inCorridor": 1,
    "error": null,
-   "seconds": 0.9
+   "seconds": 1
   },
   {
    "employer": "Phillips 66",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 65,
+   "fetched": 58,
    "hr": 1,
    "inCorridor": 1,
    "error": null,
-   "seconds": 3.3
+   "seconds": 3.1
   },
   {
    "employer": "Cemex",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 334,
-   "hr": 32,
+   "fetched": 327,
+   "hr": 30,
    "inCorridor": 3,
    "error": null,
-   "seconds": 33.9
+   "seconds": 63.2
   },
   {
    "employer": "Woodside Energy",
@@ -228,27 +228,27 @@
    "hr": 3,
    "inCorridor": 0,
    "error": null,
-   "seconds": 3.4
+   "seconds": 2.8
   },
   {
    "employer": "ExxonMobil",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 498,
+   "fetched": 501,
    "hr": 18,
    "inCorridor": 3,
    "error": null,
-   "seconds": 17.8
+   "seconds": 17.2
   },
   {
    "employer": "Arkema",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 78,
+   "fetched": 79,
    "hr": 6,
    "inCorridor": 0,
    "error": null,
-   "seconds": 11.7
+   "seconds": 13.8
   },
   {
    "employer": "Sasol",
@@ -258,27 +258,27 @@
    "hr": 2,
    "inCorridor": 0,
    "error": null,
-   "seconds": 11.2
+   "seconds": 11
   },
   {
    "employer": "Entergy",
    "adapter": "successfactors",
    "ok": true,
-   "fetched": 313,
+   "fetched": 312,
    "hr": 4,
    "inCorridor": 3,
    "error": null,
-   "seconds": 9.2
+   "seconds": 8.8
   },
   {
    "employer": "State of Louisiana",
    "adapter": "neogov",
    "ok": true,
-   "fetched": 648,
-   "hr": 12,
+   "fetched": 636,
+   "hr": 13,
    "inCorridor": 7,
    "error": null,
-   "seconds": 3.4
+   "seconds": 2.1
   },
   {
    "employer": "City of New Orleans",
@@ -288,13 +288,13 @@
    "hr": 1,
    "inCorridor": 1,
    "error": null,
-   "seconds": 1.2
+   "seconds": 2.1
   },
   {
    "employer": "City of Houston",
    "adapter": "neogov",
    "ok": true,
-   "fetched": 138,
+   "fetched": 139,
    "hr": 0,
    "inCorridor": 0,
    "error": null,
@@ -304,7 +304,7 @@
    "employer": "Harris County",
    "adapter": "neogov",
    "ok": true,
-   "fetched": 196,
+   "fetched": 199,
    "hr": 3,
    "inCorridor": 3,
    "error": null,
@@ -328,17 +328,17 @@
    "hr": 0,
    "inCorridor": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "employer": "Woman's Hospital",
    "adapter": "ultipro",
    "ok": true,
-   "fetched": 98,
+   "fetched": 96,
    "hr": 0,
    "inCorridor": 0,
    "error": null,
-   "seconds": 4.9
+   "seconds": 4
   },
   {
    "employer": "Arc of Greater New Orleans",
@@ -353,20 +353,20 @@
  ],
  "removed": [
   {
-   "id": "hilcorp-6395",
-   "origin": "curated",
-   "employer": "Hilcorp Energy Company",
-   "title": "I-26133 – HR Benefits Part-Time Intern",
-   "url": "https://hec.wd5.myworkdayjobs.com/en-US/Hilcorp_Energy_Company/job/I-26133---HR-Benefits-Part-Time-Intern_R006395-1",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (Workday HTTP 429)"
-  },
-  {
    "id": "cajun-14622",
    "origin": "curated",
    "employer": "Cajun Industries",
    "title": "HR Operations Coordinator",
    "url": "https://talent-cajunusa.icims.com/jobs/14622/hr-operations-coordinator/job",
    "reason": "HTTP 410"
+  },
+  {
+   "id": "hilcorp-6395",
+   "origin": "curated",
+   "employer": "Hilcorp Energy Company",
+   "title": "I-26133 – HR Benefits Part-Time Intern",
+   "url": "https://hec.wd5.myworkdayjobs.com/en-US/Hilcorp_Energy_Company/job/I-26133---HR-Benefits-Part-Time-Intern_R006395-1",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (Workday HTTP 429)"
   },
   {
    "id": "boyd-32276",
@@ -385,14 +385,6 @@
    "reason": "page says \"this position has been filled\""
   },
   {
-   "id": "doug-hr-assistant",
-   "origin": "curated",
-   "employer": "Doug Ashy Building Materials",
-   "title": "Human Resources Assistant",
-   "url": "https://dougashy.com/careers/?jobId=6ebf71b1-77bc-5934-617c-e5a672b1f95e",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
-  },
-  {
    "id": "aramark-674203",
    "origin": "curated",
    "employer": "Aramark",
@@ -409,12 +401,12 @@
    "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
-   "id": "arcgno-recruitment",
+   "id": "doug-hr-assistant",
    "origin": "curated",
-   "employer": "Arc of Greater New Orleans",
-   "title": "Human Resources Recruitment and Retention Coordinator",
-   "url": "https://ats.rippling.com/arcgno-jobs/jobs/3ef663aa-7e6c-4bd2-93b1-83fb631df6b6",
-   "reason": "redirected to https://ats.rippling.com/arcgno-jobs/jobs?rr_message=job_not_found"
+   "employer": "Doug Ashy Building Materials",
+   "title": "Human Resources Assistant",
+   "url": "https://dougashy.com/careers/?jobId=6ebf71b1-77bc-5934-617c-e5a672b1f95e",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
    "id": "goodwill-outreach",
@@ -425,11 +417,27 @@
    "reason": "redirected to https://easyapply.co/apply/invalidjob"
   },
   {
+   "id": "arcgno-recruitment",
+   "origin": "curated",
+   "employer": "Arc of Greater New Orleans",
+   "title": "Human Resources Recruitment and Retention Coordinator",
+   "url": "https://ats.rippling.com/arcgno-jobs/jobs/3ef663aa-7e6c-4bd2-93b1-83fb631df6b6",
+   "reason": "redirected to https://ats.rippling.com/arcgno-jobs/jobs?rr_message=job_not_found"
+  },
+  {
    "id": "olin-15704",
    "origin": "curated",
    "employer": "Olin Corporation",
    "title": "Human Resources Intern – 2027",
    "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=OLIN&cws=47&rid=15704",
+   "reason": "page says \"This job has moved or is no longer available\""
+  },
+  {
+   "id": "olin-15734",
+   "origin": "curated",
+   "employer": "Olin Corporation",
+   "title": "Human Resources Intern – 2027",
+   "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=OLIN&cws=47&rid=15734",
    "reason": "page says \"This job has moved or is no longer available\""
   },
   {
@@ -441,28 +449,20 @@
    "reason": "page says \"This job has moved or is no longer available\""
   },
   {
-   "id": "slb-19650",
-   "origin": "curated",
-   "employer": "SLB",
-   "title": "HR Intern",
-   "url": "https://apply.slb.com/careers?query=HR+Intern&start=0&pid=563499734207380&sort_by=relevance",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
-  },
-  {
-   "id": "olin-15734",
-   "origin": "curated",
-   "employer": "Olin Corporation",
-   "title": "Human Resources Intern – 2027",
-   "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=OLIN&cws=47&rid=15734",
-   "reason": "page says \"This job has moved or is no longer available\""
-  },
-  {
    "id": "olin-15674",
    "origin": "curated",
    "employer": "Olin Corporation",
    "title": "Learning and Development Intern",
    "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=OLIN&cws=47&rid=15674",
    "reason": "page says \"This job has moved or is no longer available\""
+  },
+  {
+   "id": "slb-19650",
+   "origin": "curated",
+   "employer": "SLB",
+   "title": "HR Intern",
+   "url": "https://apply.slb.com/careers?query=HR+Intern&start=0&pid=563499734207380&sort_by=relevance",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
    "id": "woodside-21642",
@@ -489,12 +489,12 @@
    "reason": "HTTP 404"
   },
   {
-   "id": "coffee-11243",
+   "id": "ceva-hrbp",
    "origin": "curated",
-   "employer": "Community Coffee",
-   "title": "Sr. Change Management Specialist",
-   "url": "https://jobs.dayforcehcm.com/en-US/communitycoffee/CANDIDATEPORTAL/jobs/11243",
-   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
+   "employer": "CEVA Logistics",
+   "title": "Senior Human Resources Business Partner - Houston, TX",
+   "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Senior-Human-Resources-Business-Partner-Houston%2C-TX-TX-77001/1409059733/",
+   "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Senior-Human-Resources-Business-Partner-Houston,-TX-TX-77001/584951-en_GB/)"
   },
   {
    "id": "ceva-talent",
@@ -505,20 +505,20 @@
    "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Management-Director-TX-77001/574931-en_GB/)"
   },
   {
-   "id": "ceva-hrbp",
-   "origin": "curated",
-   "employer": "CEVA Logistics",
-   "title": "Senior Human Resources Business Partner - Houston, TX",
-   "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Senior-Human-Resources-Business-Partner-Houston%2C-TX-TX-77001/1409059733/",
-   "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Senior-Human-Resources-Business-Partner-Houston,-TX-TX-77001/584951-en_GB/)"
-  },
-  {
    "id": "ceva-learning",
    "origin": "curated",
    "employer": "CEVA Logistics",
    "title": "Talent Development & Learning Manager",
    "url": "https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/1419392133/",
    "reason": "redirected to a page without the job (https://jobs.cmacgm-group.com/CEVALogistics/job/Houston-Tx-Talent-Development-&-Learning-Manager-TX-77001/586060-en_GB/)"
+  },
+  {
+   "id": "coffee-11243",
+   "origin": "curated",
+   "employer": "Community Coffee",
+   "title": "Sr. Change Management Specialist",
+   "url": "https://jobs.dayforcehcm.com/en-US/communitycoffee/CANDIDATEPORTAL/jobs/11243",
+   "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
    "id": "methodist-jr14522",
@@ -537,14 +537,6 @@
    "reason": "HTTP 410"
   },
   {
-   "id": "entergy-1425485100",
-   "origin": "curated",
-   "employer": "Entergy",
-   "title": "Lead HR Business Partner (Nuclear)",
-   "url": "https://jobs.entergy.com/job/St_-Francisville-Lead-HR-Business-Partner-%28Nuclear%29-Loui/1425485100/",
-   "reason": "page says \"posting has expired\""
-  },
-  {
    "id": "womans-manag008209",
    "origin": "curated",
    "employer": "Woman’s Hospital",
@@ -553,20 +545,20 @@
    "reason": "could not confirm it is open, and last verified 2026-09-13 (page did not show the job)"
   },
   {
+   "id": "entergy-1425485100",
+   "origin": "curated",
+   "employer": "Entergy",
+   "title": "Lead HR Business Partner (Nuclear)",
+   "url": "https://jobs.entergy.com/job/St_-Francisville-Lead-HR-Business-Partner-%28Nuclear%29-Loui/1425485100/",
+   "reason": "page says \"posting has expired\""
+  },
+  {
    "id": "sasol-1389318133",
    "origin": "curated",
    "employer": "Sasol",
    "title": "L&D Specialist - Technical",
    "url": "https://jobs.sasol.com/job/Lake-Charles-L&D-Specialist-Technical/1389318133/",
    "reason": "page says \"this position has been filled\""
-  },
-  {
-   "id": "auto-entergy-analyst-sr-employee-experience-new-orleans",
-   "origin": "crawled",
-   "employer": "Entergy",
-   "title": "Analyst, Sr (Employee Experience)",
-   "url": "https://jobs.entergy.com/job/New-Orleans-Analyst%2C-Sr-%28Employee-Experience%29-Loui/1447804400/",
-   "reason": "page says \"posting has expired\""
   },
   {
    "id": "laitram-8409",
